@@ -1,5 +1,5 @@
 import json,sys,os,html
-KEYS=["photos","hero","about","aboutTitle","mapq","email","sub","why","faq","name","short","niche","town","owner","phone","rating","reviews","address","badges","services","areas","quotes","headline"]
+KEYS=["tune","photos","hero","about","aboutTitle","mapq","email","sub","why","faq","name","short","niche","town","owner","phone","rating","reviews","address","badges","services","areas","quotes","headline"]
 def stub(L):
     d={k:L[k] for k in KEYS if k in L and L[k]!=""}
     j=json.dumps(d,ensure_ascii=False,separators=(",",":")).replace("</","<\\/")
